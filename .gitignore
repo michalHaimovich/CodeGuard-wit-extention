@@ -1,0 +1,50 @@
+# =========================
+# IDEs and Editors
+# =========================
+# PyCharm / IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code (in case a partner uses it)
+.vscode/
+
+# =========================
+# Python Environment
+# =========================
+# Virtual Environments
+venv/
+env/
+.venv/
+.env
+
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+
+# =========================
+# Logs and Databases
+# =========================
+*.log
+*.sqlite3
+db.sqlite3
+
+# =========================
+# Testing & Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
